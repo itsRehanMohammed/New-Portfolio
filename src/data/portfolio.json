@@ -1,0 +1,220 @@
+{
+  "meta": {
+    "title": "Rehan Mohammed | Portfolio",
+    "description": "Full Stack Developer specializing in modern web technologies",
+    "favicon": "/favicon.ico"
+  },
+
+
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Rehan",
+    "title": "Full Stack Developer",
+    "tagline": "I build exceptional digital experiences",
+    "image": "/images/profile.png",
+    "bio": [
+      "Full Stack Developer crafting scalable web and mobile applications with React, Node.js, and .NET.",
+      "Currently building enterprise logistics solutions at Softlink Global."
+    ],
+    "education": [
+      {
+        "degree": "Master of Computer Applications",
+        "field": "Artificial Intelligence",
+        "institution": "Chandigarh University",
+        "year": "2027"
+      },
+      {
+        "degree": "Bachelor of Science", 
+        "field": "Information Technology",
+        "institution": "Mumbai University",
+        "year": "2023"
+      }
+    ],
+    "stats": [
+      { "label": "Years Experience", "value": "3+" },
+      { "label": "Projects Completed", "value": "30+" },
+      { "label": "Happy Clients", "value": "20+" }
+    ],
+    "resumeLink": "/resume.pdf",
+    "cta": {
+      "primary": { "text": "View My Work", "link": "#projects" },
+      "secondary": { "text": "Download Resume", "link": "/resume.pdf" }
+    }
+  },
+    
+
+  "about": {
+    "image": "/images/profiles.jpg",
+    "bio": [
+      "I'm a passionate Full Stack Developer with over 3 years of experience building web applications that make a difference. My journey in tech started with curiosity and has evolved into a deep love for creating intuitive, performant, and accessible digital experiences.",
+      "When I'm not coding, you'll find me exploring new technologies, contributing to open-source projects, or sharing knowledge with the developer community. I believe in writing clean, maintainable code and staying up-to-date with industry best practices.",
+      "I'm currently open to new opportunities and exciting projects. Let's build something amazing together!"
+    ],
+    "stats": [
+      { "label": "Years Experience", "value": "3+" },
+      { "label": "Projects Completed", "value": "30+" },
+      { "label": "Happy Clients", "value": "20+" },
+      { "label": "GitHub Stars", "value": "1K+" }
+    ],
+    "resumeLink": "/resume.pdf"
+  },
+
+  "skills": {
+    "categories": [
+      {
+        "name": "Frontend",
+        "items": ["React", "TypeScript", "Next.js", "Tailwind CSS", "Framer Motion", "Redux"]
+      },
+      {
+        "name": "Backend",
+        "items": ["Node.js", "Express", "C#", ".NET", "PostgreSQL", "MSSQL", "MongoDB"]
+      },
+      {
+        "name": "Tools & DevOps",
+        "items": ["Git", "Docker", "AWS", "Netlify", "CI/CD", "Linux"]
+      },
+      {
+        "name": "Design",
+        "items": ["Figma", "UI/UX", "Responsive Design"]
+      }
+    ]
+  },
+
+"projects": [
+    {
+    "id": "1",
+    "title": "Capital Grow – Trading Agency Portfolio",
+    "description": "Professional portfolio website for a trading and investment agency",
+    "longDescription": "Capital Grow is a modern, responsive portfolio website built for a trading and investment agency. It highlights services, performance strategy, and brand credibility using a clean UI, smooth animations, and fast load times—optimized for both desktop and mobile users.",
+    "image": "/images/projects/capitalgrow.png",
+    "tags": ["React", "Tailwind CSS"],
+    "category": "web",
+    "liveUrl": "https://capitalgrow.netlify.app/",
+    "githubUrl": "https://github.com/itsRehanMohammed/TradingScalph",
+    "featured": false
+  },
+  {
+    "id": "2",
+"title": "CLARA – AI HR Agent",
+  "description": "AI-powered HR assistant using RAG for accurate, real-time employee support",
+  "longDescription": "CLARA is an AI-powered HR assistant built using a Retrieval-Augmented Generation (RAG) pipeline to deliver accurate, contextual answers from internal HR documents. The system supports document ingestion, intelligent text chunking, and similarity search using OpenAI embeddings and Pinecone. A Node.js and Express backend streams real-time, empathetic responses to users, while a responsive, mobile-first React UI with Tailwind CSS features typing animations and dark mode for seamless employee self-service.",
+  "image": "/images/projects/clara.png",
+  "tags": [
+    "Node.js",
+    "LangChain",
+    "OpenAI",
+    "RAG",
+    "Pinecone",
+    "SSE",
+    "React",
+    "Tailwind CSS"
+  ],
+    "category": "ai",
+    "liveUrl": "",
+    "githubUrl": "https://github.com/itsRehanMohammed/CLARA-AI-AGENT",
+    "featured": false
+  },
+ {
+    "id": "3",
+    "title": "Mosho – Restaurant Management Platform",
+    "description": "End-to-end restaurant ordering, payments, and inventory management system",
+    "longDescription": "Mosho is a full-stack restaurant management platform built to handle high-volume orders with ease. It supports online ordering, real-time inventory tracking, and secure payment processing via Razorpay. The system includes a powerful admin panel for managing menus, orders, inventory levels, pricing, and sales analytics—designed to scale for multi-branch restaurants.",
+    "image": "/images/projects/ecommerce.png",
+    "tags": ["React", "Tailwind CSS", "Node.js", "MongoDB", "Razorpay"],
+    "category": "web",
+    "liveUrl": "",
+    "githubUrl": "https://github.com/itsRehanMohammed/Mosho_Main",
+    "featured": false
+  }
+],
+
+  "experience": [
+  {
+    "id": "1",
+    "company": "Softlink Global",
+    "logo": "/images/companies/softlink.jpg",
+    "role": "Software Engineer L1",
+    "period": "June 2023 - Present",
+    "description": "Working on enterprise logistics applications across web and mobile, focusing on stability, scalability, and secure system design.",
+    "highlights": [
+      "Reduced production bugs and downtime by 90% through critical issue resolution and SOP enforcement",
+      "Built secure customer portal with JWT authentication and dynamic admin panel from SQL tables",
+      "Developed cross-platform shipment tracking app using .NET Core, React, and Capacitor—cutting development costs by 40%",
+      "Created unified broker API reducing integration effort by 70% across multiple mobile applications"
+    ]
+  },
+  {
+    "id": "2",
+    "company": "Codeango",
+    "logo": "/images/companies/codeango.jpg",
+    "role": "Software Developer Intern",
+    "period": "Feb 2023 - May 2023",
+    "description": "Full-stack development of an educational platform with secure payments and cloud deployment.",
+    "highlights": [
+      "Built full-stack educational platform with React.js and Node.js, implementing RESTful APIs for CRUD operations",
+      "Integrated Razorpay payment gateway, improving user conversion rates by 30%",
+      "Implemented JWT authentication with role-based access control for secure user management",
+      "Deployed on AWS EC2 with CI/CD pipelines, achieving 99.8% uptime"
+    ]
+  },
+    {
+      "id": "3",
+      "company": "Freelancer",
+      "logo": "/images/companies/freelance2.png",
+      "role": "Full Stack Developer",
+      "period": "2021 - 2022",
+      "description": "Delivered custom web applications for diverse clients across multiple industries",
+      "highlights": [
+        "Developed 15+ ecommerce platforms with payment integration, inventory management, and admin dashboards",
+        "Built restaurant management systems with online ordering, real-time tracking, and POS integration",
+        "Created modern agency websites with responsive design, SEO optimization, and CMS integration",
+        "Delivered projects using React, Node.js, MongoDB, and Tailwind CSS with 95%+ client satisfaction"
+      ]
+    }
+  ],
+
+  "testimonials": [
+    {
+      "id": "1",
+      "name": "Sarah Johnson",
+      "role": "CEO",
+      "company": "Tech Innovators Inc.",
+      "avatar": "/images/testimonials/sarah.jpg",
+      "quote": "John is an exceptional developer who consistently delivers high-quality work. His attention to detail and problem-solving skills have been invaluable to our team."
+    },
+    {
+      "id": "2",
+      "name": "Michael Chen",
+      "role": "Product Manager",
+      "company": "Digital Solutions Co.",
+      "avatar": "/images/testimonials/michael.jpg",
+      "quote": "Working with John was a pleasure. He understood our requirements perfectly and delivered a product that exceeded our expectations."
+    },
+    {
+      "id": "3",
+      "name": "Emily Rodriguez",
+      "role": "Startup Founder",
+      "company": "InnovateTech",
+      "avatar": "/images/testimonials/emily.jpg",
+      "quote": "John helped us build our MVP from scratch. His technical expertise and creative solutions were crucial to our successful launch."
+    }
+  ],
+
+  "contact": {
+    "email": "itsrehanmohammed@gmail.com",
+    "location": "Mumbai, IN",
+    "availability": "Open to opportunities",
+    "formEndpoint": "https://formspree.io/f/example"
+  },
+
+  "social": [
+    { "platform": "GitHub", "url": "https://github.com/itsRehanMohammed", "icon": "github" },
+    { "platform": "LinkedIn", "url": "https://www.linkedin.com/in/rehanmohammed04/", "icon": "linkedin" },
+    { "platform": "Twitter", "url": "https://twitter.com/RehaMohammed04", "icon": "twitter" },
+    { "platform": "Instagram", "url": "https://www.instagram.com/itsrehanmohammed/", "icon": "instagram" }],
+
+  "footer": {
+    "copyright": "© 2026 Rehan. All rights reserved.",
+    "tagline": "Built with ❤️ using React & Tailwind CSS"
+  }
+}
