@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Github, Linkedin, Twitter, Instagram, Dribbble, Heart } from 'lucide-react';
+import { Github, Linkedin, Twitter, Instagram, Dribbble } from 'lucide-react';
 import type { PortfolioData } from '../../types/portfolio';
 
 interface FooterProps {
