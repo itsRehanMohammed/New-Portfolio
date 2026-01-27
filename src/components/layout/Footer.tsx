@@ -93,9 +93,6 @@ export default function Footer({ data }: FooterProps) {
         {/* Bottom Bar */}
         <div className="mt-12 pt-8 border-t border-border flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-text-muted text-sm">{data.footer.copyright}</p>
-          {/* <p className="text-text-muted text-sm flex items-center gap-1">
-            Built with <Heart size={14} className="text-red-500 fill-red-500" /> using React & Tailwind CSS
-          </p> */}
         </div>
       </div>
     </footer>
